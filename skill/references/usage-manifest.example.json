@@ -1,0 +1,8 @@
+{
+  "complete": false,
+  "sessions": [
+    {"session_id": "00000000-0000-0000-0000-000000000001", "role": "lead", "task": "M1", "exclusive": false},
+    {"session_id": "00000000-0000-0000-0000-000000000002", "role": "worker", "task": "M1-parser", "exclusive": false, "new_since_baseline": false},
+    {"session_id": "00000000-0000-0000-0000-000000000003", "role": "worker", "task": "M1-tests", "exclusive": false, "new_since_baseline": false}
+  ]
+}
