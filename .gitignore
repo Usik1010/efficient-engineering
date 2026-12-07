@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.ee-*.bak
+*.ee-*.tmp
+usage-manifest.json
+baseline.json
+milestone-end.json
+*.jsonl
+*.log
+
+.ee-monitor/
+monitor.lock
+stop.request
+latest.json
+summary.json
+status.json
